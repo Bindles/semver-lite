@@ -1,0 +1,13 @@
+[package]
+name = "semver-lite"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Semantic Versioning 2.0.0 parsing, display and precedence comparison, shaped like the semver Python package."
+repository = "https://github.com/Bindles/semver-lite"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/semver-lite"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
